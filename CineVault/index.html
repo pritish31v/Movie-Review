@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineVault — Royal Screening Salon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="royal-trim" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" id="home-link">
+        <span class="brand-mark">CV</span>
+        <span class="brand-text">Cine<span class="accent">Vault</span></span>
+      </a>
+
+      <form class="search-form" id="search-form" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search cinema & series..."
+          autocomplete="off"
+        />
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">The Curated Collection</span>
+        <h1 id="page-heading">Trending Shows &amp; Movies</h1>
+        <p class="hero-sub">Hover over any poster for details. Click to open the salon and write a review.</p>
+      </div>
+      <div class="genre-bar" id="genre-bar" aria-label="Filter by genre"></div>
+    </section>
+
+    <section class="movies-grid" id="movies-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>CineVault &bull; Curated Cinema &amp; Reviews</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews — CineVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="royal-trim" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">CV</span>
+        <span class="brand-text">Cine<span class="accent">Vault</span></span>
+      </a>
+      <a class="back-link" href="index.html">&larr; Back to Collection</a>
+    </div>
+  </header>
+
+  <main class="container detail-page">
+    <section class="detail-hero" id="detail-hero">
+      <div class="detail-poster-wrap">
+        <img id="detail-poster" class="detail-poster" alt="" />
+      </div>
+      <div class="detail-info">
+        <div class="detail-badges" id="detail-badges"></div>
+        <h1 id="detail-title">Loading...</h1>
+        <p class="detail-meta" id="detail-meta"></p>
+        <p class="detail-summary" id="detail-summary"></p>
+      </div>
+    </section>
+
+    <section class="reviews-layout">
+      <div class="panel review-form-panel">
+        <h2>Write a Review</h2>
+        <p class="panel-sub">Share your thoughts for the collection ledger.</p>
+        <form id="review-form" class="review-form">
+          <label for="user-input">Your Name</label>
+          <input
+            type="text"
+            id="user-input"
+            placeholder="e.g. Pritish"
+            maxlength="60"
+            required
+          />
+
+          <label for="review-input">Your Review</label>
+          <textarea
+            id="review-input"
+            rows="4"
+            placeholder="What made it special—or forgettable?"
+            maxlength="1000"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn btn-primary" id="submit-btn">
+            Post Review
+          </button>
+        </form>
+      </div>
+
+      <div class="reviews-feed-wrap">
+        <div class="feed-header">
+          <h2>Guest Reviews</h2>
+          <span class="count-pill" id="review-count">0</span>
+        </div>
+        <div id="reviews-list" class="reviews-list">
+          <div class="state-box">Loading reviews...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="movie.js"></script>
+</body>
+</html>
